@@ -1,6 +1,6 @@
 # Hi, I'm Armaan
 
-I study astrophysics and business economics at the University of Chicago ('29). I build things with AI coding agents, mostly around games, markets and space.
+I study astrophysics and business economics at the University of Chicago ('29). I build things with  around games, markets and space.
 
 ### What I've built
 
