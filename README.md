@@ -4,7 +4,7 @@ Hey I'm Armaan! Email me armaanm@uchicago.edu or armaanmalhotra at Discord if yo
 
 My background:
 - I'm very interested in the intersection of space, software, and entrepreneurship
-- I lead startup outreach at UChicago's VC/startup club and used to own a business
-- I'm apart of UChicago Space Program
+- I lead startup outreach at UChicago's VC/startup club and used to own an ecom business
+- I'm apart of UChicago Space Program and part of NASA's L'SPACE academy
 
-As a side project, I build poker bots and am currently working on a project where I work with VCs to vibecode software companies in their portfolio to see how defensible they are. 
+Side projects: I build poker bots and am currently working on a project where I work with VCs to vibecode software companies in their portfolio to see how defensible they are. 
